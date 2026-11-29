@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein Toolchain-Wechsel braucht mehr als Befehle.</p>
-<p lang="en">A toolchain change needs more than commands.</p>
+<p lang="de">Klare Trennung ist kein Selbstzweck, sondern Service.</p>
+<p lang="en">Clear separation is not an end in itself, but a service.</p>
 </blockquote>
 <!-- MOTD:END -->
 

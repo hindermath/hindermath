@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Stabile Namen sind mentale Infrastruktur.</p>
-<p lang="en">Stable names are mental infrastructure.</p>
+<p lang="de">Tooling ist Teil der Entwicklererfahrung.</p>
+<p lang="en">Tooling is part of developer experience.</p>
 </blockquote>
 <!-- MOTD:END -->
 

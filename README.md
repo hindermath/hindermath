@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Tooling ist Teil der Entwicklererfahrung.</p>
-<p lang="en">Tooling is part of developer experience.</p>
+<p lang="de">Gute Defaults vermeiden schlechte Tage.</p>
+<p lang="en">Good defaults prevent bad days.</p>
 </blockquote>
 <!-- MOTD:END -->
 

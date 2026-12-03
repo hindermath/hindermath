@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Gute Defaults vermeiden schlechte Tage.</p>
-<p lang="en">Good defaults prevent bad days.</p>
+<p lang="de">Agentische KI wirkt am besten mit gutem Kontext.</p>
+<p lang="en">Agentic AI works best with good context.</p>
 </blockquote>
 <!-- MOTD:END -->
 

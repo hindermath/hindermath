@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Agentische KI wirkt am besten mit gutem Kontext.</p>
-<p lang="en">Agentic AI works best with good context.</p>
+<p lang="de">Ein Skript ist besser, wenn es abbrechen kann.</p>
+<p lang="en">A script is better when it can stop safely.</p>
 </blockquote>
 <!-- MOTD:END -->
 

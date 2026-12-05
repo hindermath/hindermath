@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein Skript ist besser, wenn es abbrechen kann.</p>
-<p lang="en">A script is better when it can stop safely.</p>
+<p lang="de">Eine kleine Verbesserung am Workflow wirkt oft gro&#223;.</p>
+<p lang="en">A small workflow improvement often has a big effect.</p>
 </blockquote>
 <!-- MOTD:END -->
 

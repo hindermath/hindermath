@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Eine kleine Verbesserung am Workflow wirkt oft gro&#223;.</p>
-<p lang="en">A small workflow improvement often has a big effect.</p>
+<p lang="de">Codequalit&#228;t ist Teamkultur in Artefakten.</p>
+<p lang="en">Code quality is team culture in artifacts.</p>
 </blockquote>
 <!-- MOTD:END -->
 

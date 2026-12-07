@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Codequalit&#228;t ist Teamkultur in Artefakten.</p>
-<p lang="en">Code quality is team culture in artifacts.</p>
+<p lang="de">Jedes Skript verdient eine klare Hilfeausgabe.</p>
+<p lang="en">Every script deserves clear help output.</p>
 </blockquote>
 <!-- MOTD:END -->
 

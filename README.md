@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Jedes Skript verdient eine klare Hilfeausgabe.</p>
-<p lang="en">Every script deserves clear help output.</p>
+<p lang="de">Wer Dokumente pflegt, pflegt Entscheidungen.</p>
+<p lang="en">Maintaining documents means maintaining decisions.</p>
 </blockquote>
 <!-- MOTD:END -->
 

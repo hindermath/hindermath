@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Wer Dokumente pflegt, pflegt Entscheidungen.</p>
-<p lang="en">Maintaining documents means maintaining decisions.</p>
+<p lang="de">Auch kleine Tools verdienen gute Namen.</p>
+<p lang="en">Even small tools deserve good names.</p>
 </blockquote>
 <!-- MOTD:END -->
 

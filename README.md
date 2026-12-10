@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Auch kleine Tools verdienen gute Namen.</p>
-<p lang="en">Even small tools deserve good names.</p>
+<p lang="de">Sorgfalt in Skripten spart Chaos im Alltag.</p>
+<p lang="en">Care in scripts saves everyday chaos.</p>
 </blockquote>
 <!-- MOTD:END -->
 

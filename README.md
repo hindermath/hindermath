@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Sorgfalt in Skripten spart Chaos im Alltag.</p>
-<p lang="en">Care in scripts saves everyday chaos.</p>
+<p lang="de">Ein kleiner reproduzierbarer Fehler ist ein Geschenk.</p>
+<p lang="en">A small reproducible bug is a gift.</p>
 </blockquote>
 <!-- MOTD:END -->
 

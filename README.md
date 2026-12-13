@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein Commit sollte eine Geschichte erz&#228;hlen.</p>
-<p lang="en">A commit should tell a story.</p>
+<p lang="de">Auch Legacy-Code verdient Sorgfalt.</p>
+<p lang="en">Legacy code deserves care too.</p>
 </blockquote>
 <!-- MOTD:END -->
 

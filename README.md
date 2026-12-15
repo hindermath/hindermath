@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Gute Templates beschleunigen ohne zu verflachen.</p>
-<p lang="en">Good templates accelerate without flattening.</p>
+<p lang="de">Pragmatismus ohne Prinzipien wird beliebig.</p>
+<p lang="en">Pragmatism without principles becomes arbitrary.</p>
 </blockquote>
 <!-- MOTD:END -->
 

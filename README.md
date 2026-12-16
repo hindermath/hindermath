@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Pragmatismus ohne Prinzipien wird beliebig.</p>
-<p lang="en">Pragmatism without principles becomes arbitrary.</p>
+<p lang="de">Leitplanken machen Experimente sicherer.</p>
+<p lang="en">Guardrails make experiments safer.</p>
 </blockquote>
 <!-- MOTD:END -->
 

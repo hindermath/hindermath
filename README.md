@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Leitplanken machen Experimente sicherer.</p>
-<p lang="en">Guardrails make experiments safer.</p>
+<p lang="de">Spezifikation und Umsetzung sollten einander helfen.</p>
+<p lang="en">Specification and implementation should help each other.</p>
 </blockquote>
 <!-- MOTD:END -->
 

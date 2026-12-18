@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Spezifikation und Umsetzung sollten einander helfen.</p>
-<p lang="en">Specification and implementation should help each other.</p>
+<p lang="de">Ein System ist nur so klar wie sein Setup.</p>
+<p lang="en">A system is only as clear as its setup.</p>
 </blockquote>
 <!-- MOTD:END -->
 

@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein System ist nur so klar wie sein Setup.</p>
-<p lang="en">A system is only as clear as its setup.</p>
+<p lang="de">Ein Projektplan sollte Mut machen, nicht Nebel erzeugen.</p>
+<p lang="en">A project plan should create confidence, not fog.</p>
 </blockquote>
 <!-- MOTD:END -->
 

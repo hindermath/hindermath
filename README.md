@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein Projektplan sollte Mut machen, nicht Nebel erzeugen.</p>
-<p lang="en">A project plan should create confidence, not fog.</p>
+<p lang="de">Ein gutes Review sch&#252;tzt auch die Zukunft.</p>
+<p lang="en">A good review also protects the future.</p>
 </blockquote>
 <!-- MOTD:END -->
 

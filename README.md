@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Ein gutes Review sch&#252;tzt auch die Zukunft.</p>
-<p lang="en">A good review also protects the future.</p>
+<p lang="de">Wer reproduzierbar arbeitet, arbeitet lehrbar.</p>
+<p lang="en">Reproducible work is teachable work.</p>
 </blockquote>
 <!-- MOTD:END -->
 

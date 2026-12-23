@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Tests sind Sicherheitsgurte f&#252;r Ver&#228;nderungen.</p>
-<p lang="en">Tests are seat belts for change.</p>
+<p lang="de">Nicht jede Abstraktion spart Komplexit&#228;t.</p>
+<p lang="en">Not every abstraction saves complexity.</p>
 </blockquote>
 <!-- MOTD:END -->
 

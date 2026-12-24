@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Nicht jede Abstraktion spart Komplexit&#228;t.</p>
-<p lang="en">Not every abstraction saves complexity.</p>
+<p lang="de">Prinzipien ohne Praxis bleiben Papier.</p>
+<p lang="en">Principles without practice remain paper.</p>
 </blockquote>
 <!-- MOTD:END -->
 

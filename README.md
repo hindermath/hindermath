@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Prinzipien ohne Praxis bleiben Papier.</p>
-<p lang="en">Principles without practice remain paper.</p>
+<p lang="de">Sorgfalt in Skripten spart Chaos im Alltag.</p>
+<p lang="en">Care in scripts saves everyday chaos.</p>
 </blockquote>
 <!-- MOTD:END -->
 

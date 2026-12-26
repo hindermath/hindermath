@@ -10,8 +10,8 @@
 <!-- MOTD:START -->
 <blockquote>
 <p><strong>MOTD / <span lang="en">Message of the Day</span></strong></p>
-<p lang="de">Sorgfalt in Skripten spart Chaos im Alltag.</p>
-<p lang="en">Care in scripts saves everyday chaos.</p>
+<p lang="de">Ein Projekt w&#228;chst an guten Entscheidungen, nicht an Dateien.</p>
+<p lang="en">A project grows through good decisions, not file count.</p>
 </blockquote>
 <!-- MOTD:END -->
 
